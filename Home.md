@@ -15,7 +15,7 @@ You should see a window like this:
 
 ![frame1](http://i.imgur.com/ovq9s1F.png)
 
-By default, the interface loads the path to input files for the test network called 'friends' and calls the hive plot 'hive1'. For this example, I choose to use 3 axes, not double. 
+By default, the interface loads the path to input files for the test network called 'friends' and calls the hive plot 'hive1'. For this example, I choose to use 3 axes and to double the axes so I can see edges between nodes on the same axes.
 
 Next we need to choose how to assign nodes to axes and place the nodes on axes. Since we would like the node assignment and positioning rules to be based on node properties, we click "Submit Network" to update the rule menus. The node properties labelled in the input csv file (much like the one above) are now options for node assignment and positioning rules.
 
@@ -30,5 +30,7 @@ Since there are two kinds of relationships, the number of colors is automaticall
 ![frame4](http://i.imgur.com/GXzyYMr.png)
 
 Click "Create Hive". Now open the file 'hive1.html' in the 'tests' folder in the github repository using a browser (modern browsers preferred). It should look like the image below. The interface window remains for you to try different placing and coloring rules. Don't forget the 'Load Parameters' before you change the color scheme.
+
+![hive1](http://i.imgur.com/1h4ln2b.png)
 
 Happy hive making!
