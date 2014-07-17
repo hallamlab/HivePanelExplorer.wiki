@@ -13,7 +13,7 @@ $ python gui.py
 
 You should see a window like this:
 
-![frame1](http://i.imgur.com/QGVaO8S.png)
+![frame1](http://i.imgur.com/w5KhpX2.png)
 
 By default, the interface loads the path to input files for the test network called 'friends' and calls the hive plot 'hive1'. Use the "Browse" buttons to input your node and edge files. For this example, I want to display the Friends network using 3 axes. I also choose to double the axes so I can see edges between nodes on the same axes.
 
