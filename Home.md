@@ -13,17 +13,17 @@ $ python gui.py
 
 A window will pop-up like the one below.
 
-![gui](http://i.imgur.com/zVE1BkW.png)
+![gui](http://i.imgur.com/sGBhV2o.png)
 
 ###A test case among friends
-By default, the interface loads the path to input files for the test network called 'friends'. You can use the **Browse** buttons to input your own node and edge files. For this example, I want to display the Friends network using 3 axes, as is typically done in hive plots.
+By default, the interface loads the path to input files for the test network called "friends". You can use the **Browse** buttons to input your own node and edge files. For this example, I want to display the Friends network using 3 axes, as is typically done in hive plots.
 
 ####Who is friends with who?
-Check out the [README page](https://github.com/sperez8/HivePlotter#hiveplotter) for some information on our 'friends' network. We would like to explore this social network and see for example if certain types of people tend to be friends or enemies.
+Check out the [README page](https://github.com/sperez8/HivePlotter#hiveplotter) for some information on our "friends" network. We would like to explore this social network and see for example if certain types of people tend to be friends or enemies.
 
 Let's now decide how to assign nodes (people) to axes and place the nodes along axes. These assignment and positioning rules are typically based on a node's network properties, such as degree. Since we may also want the node assignment and positioning rules to be based on node properties, we click **Submit Network**: the node properties become options in the rules' menus.
 
-![frame2](http://i.imgur.com/fvSVQhZ.png)
+![frame2](http://i.imgur.com/opBfzHZ.png)
 
 ####A first hive plot
 To see how connected our friends are, let's choose to place the nodes on axis given their degree: nodes will be partitioned into 3 bins for low, medium, and high degree nodes. Next, let's choose to position the nodes on each axis given their height: the shorter people placed near the center and taller people placed near the outer end of the axis. 
@@ -37,7 +37,7 @@ The hive plot looks like this:
 ***
 
 ####Making some pretty more complex hives
-That plot is fantastic! But a little boring. Let's say we want give the edges some colour given some properties. Let's select '*relationship*' in *Edge Style Rule*. The script detects only 2 possible values for the edge property (friends or enemies) and updates the menu for the number of colours to draw to be 2.
+That plot is fantastic! But a little boring. Let's say we want give the edges some colour given some properties. Let's select "*relationship*" in *Edge Style Rule*. The script detects only 2 possible values for the edge property (friends or enemies) and updates the menu for the number of colours to draw to be 2.
 
 We also want to see if nodes on the same axis, ie. of with similar degree in this case, are connected so we select "*True*" under *Double Axes*.
 
