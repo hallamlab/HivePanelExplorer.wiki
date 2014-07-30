@@ -13,25 +13,38 @@ $ python gui.py
 
 You should see a window like this:
 
-![frame1](http://i.imgur.com/w5KhpX2.png)
+![Imgur](http://i.imgur.com/zVE1BkW.png)
 
-By default, the interface loads the path to input files for the test network called 'friends' and calls the hive plot 'hive1'. Use the "Browse" buttons to input your node and edge files. For this example, I want to display the Friends network using 3 axes. I also choose to double the axes so I can see edges between nodes on the same axes.
+##A test case among friends
+By default, the interface loads the path to input files for the test network called 'friends'. You can use the "Browse" buttons to input your node and edge files. For this example, I want to display the Friends network using 3 axes, as is typically done in most hive plots.
 
-Next we need to decide how to assign nodes to axes and place the nodes on axes. These assignment and positioning rules are typically based on a node's network properties, such as degree. Since we would also like the node assignment and positioning rules to be based on node properties, we click "Submit Network": the node properties labelled included in the node csv file become options in the rules' menus. When a numerical property is chosen, node properties are partitioned into equally sized bins, with as many bins as there are axes. In this example, I choose to assign the nodes to axes given their degree and the script will create 3 bins for low, medium, and high degree nodes such that they contain same amount of nodes, plus or minus one. For categorical properties, like "Gender", the set of possible values is sorted alphabetically and assigned to an axes such that each axes contains the same amount of properties, again plus or minus one.
+###Who is friends with who?
+Check out the README page some information on our 'friends'. We would like to explore this social network and see for example if certain types of people tend to be friends or enemies.
 
-![frame2](http://i.imgur.com/qqtHMQw.png)
+Let's now decide how to assign nodes (people) to axes and place the nodes along axes. These assignment and positioning rules are typically based on a node's network properties, such as degree. Since we would also like the node assignment and positioning rules to be based on node properties, we click "Submit Network": the node properties labelled included in the node csv file become options in the rules' menus. Node properties are partitioned into equally sized bins, with as many bins as there are axes.
 
-In the 'friends' network I chose to place the nodes on axis given their degree. I then chose to position the nodes on each axis given their gender. Sorter by alphabetical order, the nodes which are 'alien' will appear at the center, 'boy' in the middle and 'girl' towards the ends of the axes. Finally we select how we want to color the edges: either all the same color ('uniform') or using an edge property. In this example, I choose to color them by 'relationship'. Since the script detects only 2 possible values for the edge property 'relationship' (friends or enemies), it updates the menu for the number of colors to draw to 2.
-![frame3](http://i.imgur.com/AgUejOk.png)
+![frame2](http://i.imgur.com/fvSVQhZ.png)
 
-Last but not least, select the node color and the edge color palette hue.
+### A first hive plot
+To see how connected our friends are, let's choose to place the nodes on axis given their degree: nodes will be partitioned into 3 bins for low, medium, and high degree nodes. Next, let's choose to position the nodes on each axis given their height. Click "Create and open Hive". This action will create the html file in the directory "/git/HivePlotter/tmp/" and will open the file in your default webbrowser.
 
-![frame4](http://i.imgur.com/GXzyYMr.png)
+The hive plot looks like this:
 
-Click "Create and open Hive". This action will create the html file in the directory "/git/HivePlotter/tmp/" and will open the file in your default webbrowser. The "Save hive" allows you to change the name of the plot from the defaulted "hive1.html" and save it in an appropriate location. 
+![frame3](http://i.imgur.com/7RT5KD9.png)
 
-The plot should look like the image below. The interface window remains open for you to try different placing and coloring rules and update the plot.
 
-![hive1](http://i.imgur.com/1h4ln2b.png)
+### Making some pretty more complex hives
+That plot is fantastic! But a little boring. I want give the edges some color given some properties. Let's select 'relationship' in *Edge Style Rule*. The script detects only 2 possible values for the edge property (friends or enemies) and updates the menu for the number of colors to draw to be 2.
 
-Happy hive making!
+We also want to see if nodes on the same axis, ie. with similar degrees in this case, are connected so we select "True" under *Double Axes*.
+
+![frame4](http://i.imgur.com/dPWZd8F.png)
+
+Now what if we colored the edges using a green palette and the property "friendship strength" binned in 3 colors.
+
+![frame5](http://i.imgur.com/S15XqyI.png)
+
+Now that's a plot! Don't forget to hove over nodes and edges to help you interpret your plot.
+
+###Saving the file
+ The "Save hive" allows you to change the name of the plot from the defaulted "friends.html" and save it in an appropriate location.
