@@ -1,5 +1,3 @@
-## Hive Plotter GUI tutorial
-
 Hive plotter is the old version of Hive Panel Explorer and is no longer being developed though it does still work! Below is a quick example illustrating how to create a single hive plot using the HivePlotter GUI.
 
 ###An example using the GUI
