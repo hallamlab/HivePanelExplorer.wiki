@@ -87,7 +87,7 @@ Open the **friends_nodes_panel.html** file in your browser. You should see the f
 
 You'll notice that HyPE defaults to a triple axis 2x2 panel of hive plots. Since it's a 2x2 panel (as opposed to a 3x3, or 4x4) a total of four node properties were used to build the panel (denoted in the column and rows). Two of these properties are axis assignment rules (labeled in columns) and position rules (labeled in rows). To alter these rules and design your hive panel, open the **friends_nodes_parameters.js** file in any text editor (Notepad will do the trick!) and let's edit a few lines.
 
-First, we could chose to double the axes so we can see edges coming from friends of the same gender by changing the following lines:
+First, we could chose to double the axes so we can see edges coming from friends of the same gender by changing the following lines in the **friends_nodes_parameters.js** file:
 ```
 var numAxes = 3
     doubleAxes = false
@@ -104,7 +104,7 @@ Now let's save the file we just edited, and refresh the panel on the browser. Yo
 
 ## Changing the traits used
 
-Next we shuffle the rules around a bit. Let's say that instead of clustering coefficient we would like to use betweenness centrality as an axis position rule. We do so by changing the following lines:
+Next we shuffle the rules around a bit. Let's say that instead of clustering coefficient we would like to use betweenness centrality as an axis position rule. We do so by changing the following lines, again in the **friends_nodes_parameters.js** file:
 ```
 var columntraits = ["gender","degree"];
     rowtraits = ["height","clustering"];
@@ -121,22 +121,26 @@ Now let's save the file again, and refresh the panel on the browser. Your panel 
 
 ![rules](http://i.imgur.com/01xYXL9.jpg)
 
-## Using color and filter rules
+# Exploring your hive panel
 
-Fantastic! Now let's add a bit of color... We can finally use the coloring form on the side bar. First we select what we want to color (node or edge) and then what property we want to color by (degree, gender, edge weight, etc.), the value of that property we want to select (degree > 2, gender = alien, etc.), and finally the color. Colors can be selected using basic [CSS color names](http://www.quackit.com/css/css_color_codes.cfm) (e.g., "red", "darkblue") or hex color codes (e.g., #ECB371). If would want help crafting suitable color palettes, check out [Color Brewer](http://colorbrewer2.org/).
+Once you are finished designing the core components of your panel (i.e., picking the size, e.g. 2x2 panel, picking the column and row traits, picking the scale of each assignment and position rule), you no longer need to edit the **friends_nodes_parameters.js** file and you can using the interface components to bring your hive panel to life! 
+
+## Using color rules
+
+Now let's add a bit of color... We can finally use the coloring rules form on the side bar in the interface. First we select what we want to color (node or edge) and then what property we want to color by (degree, gender, edge weight, etc.), the value of that property we want to select (degree > 2, gender = alien, etc.), and finally the color. Colors can be selected using basic [CSS color names](http://www.quackit.com/css/css_color_codes.cfm) (e.g., "red", "darkblue") or hex color codes (e.g., #ECB371). If would want help crafting suitable color palettes, check out [Color Brewer](http://colorbrewer2.org/).
 
  In the following image I colored the nodes by gender using a different color for alien, girl and boy nodes:
 
 ![color](http://i.imgur.com/czQdJ0z.jpg)
-
-### Exploring your hive panel
 
 Why color the nodes by gender you ask? Just like in a bar chart or other visualization, coloring elements helps our eyes see patterns by, for example, comparing the elements of different colors. In this case, coloring by gender always me to quickly answer questions such as:
 * Which gender has the most friends? (A: Two aliens and one boy have more than 6 friends!)
 * Who are the shortest creatures? (A: Aliens)
 * Are all creatures friends? (A: No! Girls and Boys aren't friends!)
 
-From here the sky is the limit! You can add coloring and filtering rules, search for a node using the **Search** bar, hover over nodes and edges to identify them using the tooltip, and select nodes and edges by clicking on them and seeing their position in all hive plots. Stay tuned for more tips and tricks to explore different kinds of patterns in your network using these features.
+## Exploring your hive panel
+
+From here the sky is the limit! To further dig into your panel and uncover more patterns, you can add filtering rules (which work in the same way as coloring rules), search for a node using the **Search** bar, hover over nodes and edges to identify them using the tooltip, and select nodes and edges by clicking on them and seeing their position in all hive plots. Stay tuned for more tips and tricks to explore different kinds of patterns in your network using these features.
 
 # Saving your figure
 You have now created a beautiful hive panel, let's save it. The easiest way to do so is to open your panel using the Chrome browser and saving this fantastic **SVG Crowbar** tool as a bookmark following [these instructions](http://nytimes.github.io/svg-crowbar/). Once that's done, you can click the bookmark to save your figure as an SVG file.
