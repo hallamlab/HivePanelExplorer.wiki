@@ -7,7 +7,7 @@ You will need a working version of Python on your machine, ideally version 2.7, 
 
 ## Getting Hive Panel Explorer
 
-Getting Hive Panel Explorer on your computer is quite simple. First, go the the [github homepage](https://github.com/hallamlab/HivePanelExplorer) and click **Download Zip** in the top right of the page. Unzip the file and store it somewhere convenient on your machine like your **Desktop** folder.
+Getting Hive Panel Explorer on your computer is quite simple. First, go to the [Hive Panel Explorer Github homepage](https://github.com/hallamlab/HivePanelExplorer) and click **Download Zip** in the top right of the page. Unzip the file and store it somewhere convenient on your machine like your **Desktop** folder.
 
 ![default](http://i.imgur.com/WG78zxV.jpg)
 
