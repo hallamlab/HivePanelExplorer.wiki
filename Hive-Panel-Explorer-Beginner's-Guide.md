@@ -9,6 +9,8 @@ You will need a working version of Python on your machine, ideally version 2.7, 
 
 Getting Hive Panel Explorer on your computer is quite simple. First, go the the [github homepage](https://github.com/hallamlab/HivePanelExplorer) and click **Download Zip** in the top right of the page. Unzip the file and store it somewhere convenient on your machine like your **Desktop** folder.
 
+![default](http://i.imgur.com/WG78zxV.jpg)
+
 ## Testing HyPE
 
 Let's test that everything works on some of the test data: the friends network. Open a **terminal window** (here are instructions to open a terminal window for [Windows](http://windows.microsoft.com/en-ca/windows-vista/open-a-command-prompt-window) and for a [Mac](https://www.google.ca/webhp?sourceid=chrome-instant&ion=1&espv=2&es_th=1&ie=UTF-8#q=how+to+open+terminal+on+macbook)).
@@ -33,6 +35,11 @@ d-----       2015-11-14   2:16 PM                test
 -a----       2015-10-27   2:38 PM           1775 LICENCE.txt
 -a----       2015-11-14   2:24 PM           5750 README.md
 ```
+
+And using your file explorer, you should see something like this:
+
+![default](http://i.imgur.com/QxXfHdb.jpg)
+
 
 If you want to take a look at the friends network node and edge data, check out the **test/friend_data/** folder which contains the node data in the **friends_nodes.txt** file and the edge data in the **friends_edges.txt** file.
 
@@ -146,4 +153,3 @@ From here the sky is the limit! To further dig into your panel and uncover more 
 You have now created a beautiful hive panel, let's save it. The easiest way to do so is to open your panel using the Chrome browser and saving this fantastic **SVG Crowbar** tool as a bookmark following [these instructions](http://nytimes.github.io/svg-crowbar/). Once that's done, you can click the bookmark to save your figure as an SVG file.
 
 Happy hive plotting!
-
