@@ -122,13 +122,15 @@ var columntraits = ["gender","degree"];
     rowtraits = ["height","betweenness_centrality"];
 ```
 
-If we wanted a 3x3 hive panel, we could simply add properties to the list variables above such that there are three ```columntraits``` and 3 ```rowtraits```. To see all the available properties we can use and their names, simply checkout the **coloring rule form** in the right side bar of the HyPE interface. We can also change the scale used (linear, log, even, rank) for each axis rule by modifying the ```columnTraitScales``` and ```rowTraitScales``` variables.
+If we wanted a 3x3 hive panel, we could simply add properties to the list variables above such that there are three ```columntraits``` and 3 ```rowtraits```. To see all the available properties we can use and their names, simply checkout the **coloring rule form** in the right side bar of the HyPE interface (see screenshot of interface below). We can also change the scale used (linear, log, even, rank) for each axis rule by modifying the ```columnTraitScales``` and ```rowTraitScales``` variables.
 
 Now let's save the file again, and refresh the panel on the browser. Your panel should now look like (I reverted back to single axes):
 
 ![rules](http://i.imgur.com/01xYXL9.jpg)
 
 # Exploring your hive panel
+
+![default](http://i.imgur.com/maHHRi1.jpg)
 
 Once you are finished designing the core components of your panel (i.e., picking the size, e.g. 2x2 panel, picking the column and row traits, picking the scale of each assignment and position rule), you no longer need to edit the **friends_nodes_parameters.js** file and you can using the interface components to bring your hive panel to life! 
 
