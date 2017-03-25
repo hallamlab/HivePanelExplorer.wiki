@@ -1,4 +1,4 @@
-##Welcome to the Hive Panel Explorer wiki!
+## Welcome to the Hive Panel Explorer wiki!
 
 Here you will find:
 * a [quick start guide](https://github.com/hallamlab/HivePanelExplorer/wiki/Hive-Panel-Explorer-Beginner's-Guide) to help you design and build your own hive panels in no time
