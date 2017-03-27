@@ -1,1 +1,1 @@
-This tutorial was made (and tested) by Sarah Perez (sperez8). If you have any questions or concerns please don't hesitate to ask!
+This page is maintained by [sperez8](https://github.com/sperez8).
