@@ -1,19 +1,19 @@
-So you want to build a hive panel? You are in the right place. Let's get you started.
+So you want to build a hive panel? You are in the right place. This tutorial should take you 20-30 minutes to complete and get you to build and modify a hive panel. We purposefully glance over how to make certain design choices and instead focus on the technical aspects. Stay tuned for tips on how to make the right design choices to build a functional and explorable hive panel.
 
 # Setup
 
-You will need a working version of Python on your machine, ideally version 2.7, as well as the [NumPy](http://www.numpy.org/) package. You can download Python [here](https://www.python.org/downloads/) and Numpy [here](http://sourceforge.net/projects/numpy/files/).
+You will need a working version of Python on your machine, ideally version 2.7, as well as the [NumPy](http://www.numpy.org/) package, any version older then 1.11.0. You can download Python [here](https://www.python.org/downloads/) and Numpy [here](http://sourceforge.net/projects/numpy/files/).
 
 
 ## Getting Hive Panel Explorer
 
-Getting Hive Panel Explorer on your computer is quite simple. First, go to the [Hive Panel Explorer Github homepage](https://github.com/hallamlab/HivePanelExplorer) and click **Download Zip** in the top right of the page. Unzip the file and store it somewhere convenient on your machine like your **Desktop** folder.
+Getting Hive Panel Explorer on your computer is quite simple. First, go to the [Hive Panel Explorer Github homepage](https://github.com/hallamlab/HivePanelExplorer) and click **Download Zip** in the top right of the page. Unzip the zip file and store the folder somewhere convenient on your machine like your **Desktop** folder.
 
 ![default](http://i.imgur.com/WG78zxV.jpg)
 
 ## Testing HyPE
 
-Let's test that everything works on some of the test data: the friends network. Open a **terminal window** (here are instructions to open a terminal window for [Windows](http://windows.microsoft.com/en-ca/windows-vista/open-a-command-prompt-window) and for a [Mac](https://www.google.ca/webhp?sourceid=chrome-instant&ion=1&espv=2&es_th=1&ie=UTF-8#q=how+to+open+terminal+on+macbook)).
+Let's test that everything works on some of the test data: the friends network. Open a **terminal window** (here are instructions to open a terminal window for [Windows](https://www.youtube.com/watch?v=hhxu97_cvDk) and for a [Mac](https://www.youtube.com/watch?v=zw7Nd67_aFw)).
 
 From the terminal window, change directories until you are in the **HivePanelExplorer** folder you just unzipped. The command "cd" simply stands for "change directory":
 ```
@@ -24,7 +24,7 @@ You can view what files are in this folder using the "ls" command or by opening 
 ```
 $ ls
 
-    Directory: C:\Users\Sarah\Documents\git\HivePanelExplorer
+    Directory: C:\Users\Sarah\Desktop\HivePanelExplorer
 
 Mode                LastWriteTime         Length Name
 ----                -------------         ------ ----
@@ -80,11 +80,11 @@ It worked! The friends dataset has many node and edge attributes which the pytho
 
 ##Quick file overview
 
-Now let's see what was created by running the python script. Open the **test/friend_data/** folder in your file explorer and you should now see 11 files: 2 are the original node and edge data files and 9 new files have been created. Luckily there are only two files you really need to worry about:
+Now let's see what was created when we ran the python script. Open the **test/friend_data/** folder in your file explorer and you should now see 11 files: 2 are the original node and edge data files and 9 new files have been created. Luckily there are only two files you really need to worry about:
 
 **friends_nodes_panel.html** displays the panel. Simply open this file using any modern browser. You will never need to alter this file.
 
-**friends_nodes_parameters.js** contains all the hive panel design specifications. This is where the magic happens. You can redesign your panel by modifying this file.
+**friends_nodes_parameters.js** contains all the hive panel design specifications. This is where the magic happens. You can redesign your panel by modifying this file. Each line in this file controls some design aspect as described by the commented text (everything after a "#" symbol).
 
 Open the **friends_nodes_panel.html** file in your browser. You should see the following hive panel:
 
@@ -109,6 +109,8 @@ Now let's save the file we just edited, and refresh the panel on the browser. Yo
 
 ![double](http://i.imgur.com/0eJMhQH.jpg)
 
+Now that the axes are duplicated, we can see the edges between nodes that are assigned to the same axis. We revert to single axes for the rest of this tutorial by simply undoing the edit above.
+
 ## Changing the traits used
 
 Next we shuffle the rules around a bit. Let's say that instead of clustering coefficient we would like to use betweenness centrality as an axis position rule. We do so by changing the following lines, again in the **friends_nodes_parameters.js** file:
@@ -122,9 +124,18 @@ var columntraits = ["gender","degree"];
     rowtraits = ["height","betweenness_centrality"];
 ```
 
-If we wanted a 3x3 hive panel, we could simply add properties to the list variables above such that there are three ```columntraits``` and 3 ```rowtraits```. To see all the available properties we can use and their names, simply checkout the **coloring rule form** in the right side bar of the HyPE interface (see screenshot of interface below). We can also change the scale used (linear, log, even, rank) for each axis rule by modifying the ```columnTraitScales``` and ```rowTraitScales``` variables.
+If we wanted a 3x3 hive panel, we could simply add properties to the list variables above such that there are three ```columntraits``` and 3 ```rowtraits```. To see all the available properties we can use and their names, simply checkout the **coloring rule form** in the right side bar of the HyPE interface (see screenshot of interface below). We can also change the scale used (linear, log, even, rank) for each axis rule by modifying the ```columnTraitScales``` and ```rowTraitScales``` variables. We specify that we would like the nodes to by positioned on the axis linearly by modifying the following lines:
 
-Now let's save the file again, and refresh the panel on the browser. Your panel should now look like (I reverted back to single axes):
+```
+var columnTraitScales = {"gender":"linear","degree":"linear"}
+	rowTraitScales = {"height":"linear","clustering":"linear"}   
+```
+to
+```
+var columnTraitScales = {"gender":"linear","degree":"linear"}
+	rowTraitScales = {"height":"linear","betweenness_centrality":"linear"}   
+```
+Now let's save the file again, and refresh the panel on the browser. Your panel should now look like:
 
 ![rules](http://i.imgur.com/01xYXL9.jpg)
 
