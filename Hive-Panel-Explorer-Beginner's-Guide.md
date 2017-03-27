@@ -78,7 +78,7 @@ It worked! The friends dataset has many node and edge attributes which the pytho
 
 # Designing the hive panel
 
-##Quick file overview
+## Quick file overview
 
 Now let's see what was created when we ran the python script. Open the **test/friend_data/** folder in your file explorer and you should now see 11 files: 2 are the original node and edge data files and 9 new files have been created. Luckily there are only two files you really need to worry about:
 
